@@ -6,4 +6,4 @@ Welcome to the assessment wiki!
 Chromeでしか動きません。
 
 ###　診断結果
-[こちら]　(result)
+[こちら](result)
